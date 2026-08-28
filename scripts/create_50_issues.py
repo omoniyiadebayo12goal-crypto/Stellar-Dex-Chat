@@ -3,6 +3,8 @@
 import subprocess
 import sys
 
+import utils.transport
+import utils.session
 REPO = "leojay-net/Stellar-Dex-Chat"
 
 issues = [
